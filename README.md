@@ -2,11 +2,11 @@
 تطبيق بيجمعلك كل الطرق للتخلص من كراكيبك في مكان واحد؛ بيع حاجاتك، بدلها بحاجة تلزمك، اتبرع بيها لغيرك، أو سلمها لإعادة التدوير ، وكل ده بمعاملات آمنة.
  
 Team
-Amr Magdy 
-Sohila Khaled 
-Mariam Tamer 
-Hossam Eldeen 
-Mohaned Ahmed 
+ Amr Magdy 
+ Sohila Khaled 
+ Mariam Tamer 
+ Hossam Eldeen 
+ Mohaned Ahmed 
 
 Work Plan
 Phase 1: Research & User Experience (Week 1)
