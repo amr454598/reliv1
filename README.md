@@ -8,12 +8,13 @@ Reliv
 تطبيق بيجمعلك كل الطرق للتخلص من كراكيبك في مكان واحد؛ بيع حاجاتك، بدلها بحاجة تلزمك، اتبرع بيها لغيرك، أو سلمها لإعادة التدوير ، وكل ده بمعاملات آمنة.
 
 3. Team Members
-Amr Magdy
-Sohila Khaled
-Mariam Tamer
-Hossam Eldeen
-Mohaned Ahmed
-4. Work Plan
+- Amr Magdy
+- Sohila Khaled
+- Mariam Tamer
+- Hossam Eldeen
+- Mohaned Ahmed
+
+  4. Work Plan
 Phase 1: Research & User Experience (Week 1)
 
 Market and competitor analysis, defining User Personas, and mapping the User Journey for the 4 core paths (Sell, Swap, Donate, Repair & Recycle).
