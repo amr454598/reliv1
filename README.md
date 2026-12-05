@@ -58,7 +58,8 @@ Mohanad Ahmed:
 
 Managing the product lifecycle, tracking deadlines, and coordinating team deliverables.
 Documenting product requirements, writing use cases, and preparing the final project deck and documentation.
-6. KPIs – Key Performance Indicators
+
+ 6. KPIs – Key Performance Indicators
 User Flow Efficiency: High task success rate (above 95%) during interactive prototyping tests for the 4 main paths.
 Visual Consistency: 100% adherence to the defined Design System, components, and neon dark-mode token system in Figma.
 Information Architecture Clarity: Seamless navigation transitions, quick information retrieval, and clear visual hierarchy verified through prototype testing.
