@@ -73,3 +73,6 @@ Eman Abdellatif
 Figma Link
 
 [View Figma File](https://www.figma.com/design/LLRYKjFvYowsbNXMtE5rbv/Reliv?node-id=0-1&t=Apx4DXHdfHOgSSO7-1)
+
+  case study
+[UX_Case_Study.pdf](https://github.com/user-attachments/files/36188577/UX_Case_Study.pdf)
